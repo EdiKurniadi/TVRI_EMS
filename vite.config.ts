@@ -10,7 +10,7 @@ export default defineConfig(({ mode }) => {
         host: '0.0.0.0',
       },
       // Use relative asset paths so the bundle works under GitHub Pages subpaths.
-      base: './',
+      base: '/TVRI_EMS/',
       plugins: [react()],
       define: {
         'process.env.API_KEY': JSON.stringify(env.GEMINI_API_KEY),
